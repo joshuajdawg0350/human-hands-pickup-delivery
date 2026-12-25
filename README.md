@@ -1,14 +1,12 @@
 # Human Hands — Pick Up & Deliver, Springfield, MO
 
-Need something picked up and delivered in person in Springfield, MO? Post it on Human Hands: you set the price, a local worker runs it, photo proof on jobs.
+Have a prepaid order waiting across town in Springfield, Missouri? Post the pickup and delivery details and ask for a photo at drop-off.
 
-- Workers set their own price and keep 100% of it, plus 100% of tips
-- Posters pay their price + 15% — that's the whole cost
-- 12 founding workers signed up. First paid job completed end to end
-- Signing up is one simple tap — Sign in with Google
+The poster sets the job price and pays a **20% platform fee** on top. The worker keeps **100% of the posted price and 100% of tips**.
 
-Post a job: https://jdawgsindustries.com/human-hands/board.html
-Work as a Hand: https://jdawgsindustries.com/human-hands/work.html
+The worker sends photo proof for the poster to review before payment.
+
+[Post a job](https://humanhands.digital/board.html) · [Work as a Hand](https://humanhands.digital/work.html) · [Pricing](https://humanhands.digital/pricing.html)
 
 **No fancy logos. Just quality products.**
 
